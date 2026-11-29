@@ -1,4 +1,4 @@
-<p align="center">
+d20f20e6ffd5f99774af2b4484fa14476564549c<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark-2x.png">
     <source media="(prefers-color-scheme: light)" srcset="images/banner-light-2x.png">
